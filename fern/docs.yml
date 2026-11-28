@@ -2,7 +2,7 @@
 
 instances:
   - url: my-portfolio.docs.buildwithfern.com
-title: My portfolio | Documentation
+title: API documentation | Documentation
 layout:
   searchbar-placement: sidebar
   page-width: full
