@@ -1,18 +1,14 @@
 # yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
 
 instances:
-  - url: my-portfolio.docs.buildwithfern.com
+  - url: apidocumentation.docs.mockapi.com
 title: API documentation | Documentation
 layout:
   searchbar-placement: sidebar
   page-width: full
 navigation:
-  - api: Ecommerce product API
-    slug: ecommerce-product-api
-    flattened: true
-    layout:
-      - page: Introduction
-        path: docs/pages/introduction.mdx
+ - page: Ecommerce product API
+    path: docs/pages/introduction.mdx
 colors:
   accent-primary:
     light: "#008700"
