@@ -1,5 +1,5 @@
 ---
-title: Introduction
+title: Ecommerce product API
 ---
 
 ## Overview
@@ -8,7 +8,18 @@ This collection demonstrates and tests the full CRUD lifecycle of a product cata
 
 ## Getting Started
 
-To begin, simply run the requests in the Collection Runner.
+### Prerequisites
+
+Before testing the Product Catalog API, ensure you have the following:
+
+- **REST API Client:**
+  An API testing tool such as Postman, Insomnia, or cURL to send HTTP requests.
+- **Internet Connection:**
+  An active internet connection to access the hosted MockAPI endpoints.
+- **Basic API Knowledge:**
+  Familiarity with HTTP methods (GET, POST, PUT, and DELETE) and JSON request bodies.
+- **Base URL:**
+  Access to the Product Catalog API base URL provided in this documentation.
 
 ### Authentication
 
@@ -116,6 +127,7 @@ All endpoints are hosted at `https://6aefda2cb9925b27ce170957.mockapi.io/`
 
 </Tab>
 </Tabs>
+
 **Update product details (request body)**
 
 <Tabs>
@@ -175,12 +187,11 @@ All endpoints are hosted at `https://6aefda2cb9925b27ce170957.mockapi.io/`
 
 </Tab>
 </Tabs>
+
 ## Notes
 
 - This is a mock API, so stored data may be reset, and IDs may change. Update the product ID in the URLs if a request returns 404.
-    
 - Saved example responses show typical results and are not guaranteed.
-    
 
 ## Usage
 
@@ -188,8 +199,9 @@ Run the requests in the order above, either one by one or with the Collection Ru
 
 ## Troubleshooting and Error codes
 
-- **400: Bad request**: Verify that the required fields are present and that their data types match the API schema.
-    
-- **404: Resource not found**: Verify that the product ID is correct and that the product exists in the database.
-    
-- **500: Server-side error**: Check whether the server is temporarily down or experiencing high traffic, then retry the request.
+- **400: Bad request**
+  : Verify that the required fields are present and that their data types match the API schema.
+- **404: Resource not found**
+  : Verify that the product ID is correct and that the product exists in the database.
+- **500: Server-side error**
+  : Check whether the server is temporarily down or experiencing high traffic, then retry the request.
