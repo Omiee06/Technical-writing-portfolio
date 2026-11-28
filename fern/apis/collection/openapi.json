@@ -2,7 +2,7 @@
   "info": {
     "title": "E-commerce product API",
     "version": "1.0.0",
-    "description": "## Overview\n\nThis collection demonstrates and tests the full CRUD lifecycle of a product catalog for an e-commerce application. The product data is stored in a mock database created with [MockAPI](https://mockapi.io), and MockAPI also generates the REST API used to access it. The collection runs against the `/products` endpoint of this API, so it is safe to experiment with.\n\n## Getting Started\n\n###Prerequisites
+    "description": "## Overview\n\nThis collection demonstrates and tests the full CRUD lifecycle of a product catalog for an e-commerce application. The product data is stored in a mock database created with [MockAPI](https://mockapi.io), and MockAPI also generates the REST API used to access it. The collection runs against the `/products` endpoint of this API, so it is safe to experiment with.\n\n## Getting Started\n\n### Prerequisites
 
 Before testing the Product Catalog API, ensure you have the following:
 
