@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+
+instances:
+  - url: my-portfolio.docs.buildwithfern.com
+title: My portfolio | Documentation
+layout:
+  searchbar-placement: sidebar
+  page-width: full
+navigation:
+  - api: Ecommerce product API
+    slug: ecommerce-product-api
+    flattened: true
+    layout:
+      - page: Introduction
+        path: docs/pages/introduction.mdx
+colors:
+  accent-primary:
+    light: "#008700"
+    dark: "#64EDF4"
+  background:
+    light: "#FFFFFF"
+    dark: "#274347"
+  card-background:
+    dark: "#1a1a1c"
+    light: "#FFFFFF"
+  border:
+    light: "#E5E7EB"
+    dark: "#A9C1F4"
+theme:
+  page-actions: toolbar
+  footer-nav: minimal
+  body: canvas
+  tabs: bubble
+  sidebar: minimal
+logo:
+  dark: docs/assets/logo-dark.svg
+  light: docs/assets/logo.svg
+  height: 20
+favicon: docs/assets/favicon.svg
+css:
+  - styles.css
+  - docs/assets/onboarding-theme.css
+typography:
+  headingsFont:
+    name: Space Grotesk
+  bodyFont:
+    name: Outfit
