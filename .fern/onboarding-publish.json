@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "a796f5c6a840c0597826c2c35f4fe7767a742426141d460ba8c6d82120868fe8",
+  "docsUrl": "https://my-portfolio.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
